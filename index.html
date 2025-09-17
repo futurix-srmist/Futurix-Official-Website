@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Futurix — Student Technology Association" />
+  <title>Futurix • Student Technology Association</title>
+
+  <!-- Google Fonts: Inter + Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif'],
+            heading: ['Poppins', 'sans-serif']
+          },
+          colors: { dark: '#0a0a0a' },
+        }
+      }
+    }
+  </script>
+  <style>
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: "Poppins", sans-serif !important;
+    }
+
+    p,
+    a,
+    span {
+      font-family: "Inter", sans-serif !important;
+    }
+
+    /* Core team image alignment */
+    .team-img {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #a855f7;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Logo circle style */
+    .logo-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body class="bg-dark text-slate-100 antialiased">
+
+  <!-- Header & Navigation -->
+  <header class="fixed top-0 w-full z-50">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative flex items-center justify-between h-16">
+        <div class="absolute inset-0 -z-10 backdrop-blur-lg bg-black/50 border-b border-white/10"></div>
+        <a href="#home" class="flex items-center gap-2">
+          <img src="futurixlogo.jpg" alt="Futurix Logo" class="logo-circle border border-purple-400" />
+          <span
+            class="text-2xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-fuchsia-500">FUTURIX</span>
+        </a>
+        <div class="hidden md:flex space-x-6">
+          <a href="#about" class="hover:text-purple-400">About</a>
+          <a href="#events" class="hover:text-purple-400">Events</a>
+          <a href="#team" class="hover:text-purple-400">Team</a>
+          <a href="#contact" class="hover:text-purple-400">Contact</a>
+        </div>
+        <button id="menu-btn" class="md:hidden">
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden mt-2 bg-black/80 rounded-lg border border-white/10 p-4">
+        <a href="#about" class="block py-2">About</a>
+        <a href="#events" class="block py-2">Events</a>
+        <a href="#team" class="block py-2">Team</a>
+        <a href="#contact" class="block py-2">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center text-center px-6 pt-20 
+         bg-gradient-to-b from-[#0a0a0a] to-[#1a002b] transition-all duration-700 ease-in-out">
+      <div>
+        <h1 class="text-5xl sm:text-7xl font-bold bg-clip-text text-transparent 
+               bg-gradient-to-r from-purple-400 via-fuchsia-500 to-pink-500 leading-tight">
+          Innovate. Integrate. Inspire.
+        </h1>
+        <p class="mt-6 max-w-2xl mx-auto text-lg text-slate-300">
+          Futurix is a student-run technology association exploring cutting-edge tech,
+          building impactful projects, and inspiring innovation.
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="#events" class="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-fuchsia-500 
+                    text-white font-semibold hover:scale-105 transition-transform duration-300">
+            Explore Events
+          </a>
+          <a href="#contact" class="px-6 py-3 rounded-lg border border-purple-400/50 
+                    hover:bg-purple-500/10 transition-colors duration-300">
+            Join Us
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-6">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center">About Us</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <img src="https://i.postimg.cc/VLTW2yJN/Whats-App-Image-2025-09-15-at-21-52-45-dfce1dbe.jpg" width="1200"
+            height="800" class="rounded-lg border border-white/10 shadow-lg order-last md:order-first" />
+          <div class="text-slate-300 space-y-4">
+            <p>Futurix was founded to bridge classroom learning with real-world applications. We are a community of
+              passionate builders, creators, and innovators.</p>
+            <p><strong>Vision:</strong> To empower every student with the skills and mindset to thrive in the future of
+              technology.</p>
+            <p><strong>Mission:</strong> To provide a collaborative and inclusive platform for learning, building, and
+              sharing technological knowledge.</p>
+            <p><strong>Objectives:</strong> We achieve our mission through hands-on workshops, competitive hackathons,
+              insightful guest talks by industry experts, and by building real-world projects.</p>
+          </div>
+        </div>
+        <div class="mt-20">
+          <h3 class="text-2xl font-semibold mb-6 text-center">Convenor's Message</h3>
+          <div
+            class="flex flex-col md:flex-row items-center gap-6 bg-black/60 border border-white/10 rounded-lg p-6 max-w-4xl mx-auto">
+            <img src="https://i.postimg.cc/tZxDdJYp/Kanisha-ma-am.png"
+              class="w-32 h-32 rounded-full object-cover border-2 border-purple-400 flex-shrink-0" />
+            <div>
+              <h4 class="font-semibold text-lg">Dr. Kanisha B</h4>
+              <p class="text-sm text-slate-400">Convenor, Futurix Association</p>
+              <blockquote class="mt-3 text-slate-300 italic border-l-2 border-purple-400 pl-4">“At Futurix, our goal is
+                to encourage innovation, teamwork, and hands-on learning. We nurture young technologists to become
+                future leaders who solve real-world challenges.”</blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events"
+      class="py-16 px-6 bg-gradient-to-b from-[#0a0a0a] to-[#1a002b] transition-all duration-700 ease-in-out">
+      <div class="max-w-6xl mx-auto">
+
+        <!-- Heading -->
+        <h2 class="text-3xl font-bold mb-12 text-center text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-fuchsia-500 to-pink-500 
+               animate-fade-in">
+          Events
+        </h2>
+
+        <!-- Past Events -->
+        <h3 class="text-xl font-semibold mb-6 text-slate-200">Past Events</h3>
+        <div class="grid md:grid-cols-3 gap-6 mb-12">
+          <!-- Past Event Card 1 -->
+          <div class="bg-black/50 border border-white/10 rounded-lg overflow-hidden transform hover:-translate-y-3 hover:shadow-xl hover:shadow-purple-500/20 
+                  transition-all duration-500 ease-in-out">
+            <img src="https://i.postimg.cc/qv5qjQY2/lens.jpg"
+              class="w-full h-40 object-cover transition-transform duration-500 hover:scale-105" />
+            <div class="p-4">
+              <h4 class="font-semibold text-slate-100">Lens Lumina 2025</h4>
+              <p class="text-sm text-slate-300 mt-1">A creative non-tech event celebrating photography, storytelling,
+                and visual expression. Students showcased their artistic side beyond technology.</p>
+              <span class="text-xs text-slate-400 mt-2 block">26th August, 2025</span>
+            </div>
+          </div>
+
+          <!-- Past Event Card 2 -->
+          <div class="bg-black/50 border border-white/10 rounded-lg overflow-hidden transform hover:-translate-y-3 hover:shadow-xl hover:shadow-purple-500/20 
+                  transition-all duration-500 ease-in-out">
+            <img src="https://i.postimg.cc/k4ZyCxBS/Ultron8.jpg"
+              class="w-full h-40 object-cover transition-transform duration-500 hover:scale-105" />
+            <div class="p-4">
+              <h4 class="font-semibold text-slate-100">Ultron 8.0</h4>
+              <p class="text-sm text-slate-300 mt-1">The flagship event of Futurix — a grand festival combining both
+                technical and non-technical competitions, workshops, and fun activities, bringing together the best of
+                both worlds.</p>
+              <span class="text-xs text-slate-400 mt-2 block">29th-31st January,2025</span>
+            </div>
+          </div>
+
+          <!-- Past Event Card 3 -->
+          <div class="bg-black/50 border border-white/10 rounded-lg overflow-hidden transform hover:-translate-y-3 hover:shadow-xl hover:shadow-purple-500/20 
+                  transition-all duration-500 ease-in-out">
+            <img src="https://i.postimg.cc/QFNfHsmb/Tech-mesh-2024.avif"
+              class="w-full h-40 object-cover transition-transform duration-500 hover:scale-105" />
+            <div class="p-4">
+              <h4 class="font-semibold text-slate-100">Tech Mesh 2024</h4>
+              <p class="text-sm text-slate-300 mt-1"> A technical showdown where participants explored coding
+                challenges, problem-solving, and innovative tech projects.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upcoming Events -->
+        <h3 class="text-xl font-semibold mb-6 text-slate-200">Upcoming Events</h3>
+        <div class="grid md:grid-cols-2 gap-6">
+          <!-- Upcoming Event Card 1 -->
+          <div class="p-[2px] rounded-lg bg-gradient-to-r from-purple-400 via-fuchsia-500 to-pink-500">
+            <div class="bg-black/50 rounded-lg overflow-hidden flex flex-col md:flex-row items-center justify-center transform hover:scale-[1.02] 
+                hover:shadow-lg hover:shadow-pink-500/20 transition-all duration-500 ease-in-out">
+
+              <!-- Event Poster -->
+              <div class="w-full md:w-1/2 flex items-center justify-center">
+                <img src="techmeshposter.png" alt="Tech Mesh 2025 Poster"
+                  class="h-56 md:h-full object-cover transition-transform duration-500 hover:scale-105" />
+              </div>
+
+              <!-- Event Content -->
+              <div class="p-6 flex flex-col items-center justify-center text-center w-full md:w-1/2">
+                <h4 class="font-semibold text-lg text-slate-100">Tech Mesh 2025</h4>
+                <p class="text-sm text-slate-300 mt-2">A technical showdown where participants explore coding
+                  challenges, problem-solving, and innovative tech projects.</p>
+                <span class="text-xs text-slate-400 mt-2 block">22-23 Sep 2025</span>
+                <a href="https://unstop.com/o/q0l1N4u?lb=8ppDWExF" target="_blank" class="mt-4 inline-block px-6 py-2 rounded bg-gradient-to-r from-purple-500 to-fuchsia-500 
+                  text-white font-semibold hover:from-purple-600 hover:to-fuchsia-600 transition-all duration-300">
+                  Register Now
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Upcoming Event Card 2 -->
+        <!-- <div class="bg-black/50 border border-white/10 rounded-lg overflow-hidden flex flex-col md:flex-row transform hover:scale-[1.02] 
+                  hover:shadow-lg hover:shadow-pink-500/20 transition-all duration-500 ease-in-out">
+        <img src="https://placehold.co/500x250/0a0a0a/d946ef?text=Upcoming+Event" 
+             class="w-full md:w-1/2 h-56 md:h-auto object-cover transition-transform duration-500 hover:scale-105"/>
+        <div class="p-6 flex flex-col justify-center">
+          <h4 class="font-semibold text-lg text-slate-100">[Event Name]</h4>
+          <p class="text-sm text-slate-300 mt-1">[Short event description goes here.]</p>
+          <span class="text-xs text-slate-400 mt-2 block">[Date]</span>
+          <a href="#" 
+             class="mt-4 inline-block w-full text-center md:w-auto px-4 py-2 rounded bg-gradient-to-r from-purple-500 to-fuchsia-500 
+                    text-white font-semibold hover:from-purple-600 hover:to-fuchsia-600 transition-all duration-300">
+            Register Now
+          </a>
+        </div>
+      </div>-->
+      </div>
+
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-16 px-6">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center">Our Team</h2>
+        <h3 class="text-xl font-semibold mb-6 text-center">Core Team</h3>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+          <!-- Team Member 1 -->
+          <div class="p-[2px] rounded-lg bg-gradient-to-r from-purple-400 via-fuchsia-500 to-pink-500">
+            <div class="bg-black/50 rounded-lg p-6 text-center">
+              <img src="https://i.postimg.cc/4K8kVk65/core-Abhi.jpg" class="team-img" />
+              <h4 class="mt-4 font-semibold">Abhi Kharel</h4>
+              <p class="text-sm text-slate-400">President</p>
+            </div>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="p-[2px] rounded-lg bg-gradient-to-r from-purple-400 via-fuchsia-500 to-pink-500">
+            <div class="bg-black/50 rounded-lg p-6 text-center">
+              <img src="https://i.postimg.cc/sBfCMDhx/core-Debosmita.jpg" class="team-img" />
+              <h4 class="mt-4 font-semibold">Debosmita Paul</h4>
+              <p class="text-sm text-slate-400">Vice President</p>
+            </div>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div class="p-[2px] rounded-lg bg-gradient-to-r from-purple-400 via-fuchsia-500 to-pink-500">
+            <div class="bg-black/50 rounded-lg p-6 text-center">
+              <img src="https://i.postimg.cc/KRL2VWbG/core-Raunak.jpg" class="team-img" />
+              <h4 class="mt-4 font-semibold">Raunak Raj</h4>
+              <p class="text-sm text-slate-400">Secretary</p>
+            </div>
+          </div>
+
+          <!-- Team Member 4 -->
+          <div class="p-[2px] rounded-lg bg-gradient-to-r from-purple-400 via-fuchsia-500 to-pink-500">
+            <div class="bg-black/50 rounded-lg p-6 text-center">
+              <img src="https://i.postimg.cc/3kFHrDWz/core-Varshini.jpg" class="team-img" />
+              <h4 class="mt-4 font-semibold">Varshini Myadam</h4>
+              <p class="text-sm text-slate-400">Vice Secretary</p>
+            </div>
+          </div>
+
+          <!-- Team Member 5 -->
+          <div class="p-[2px] rounded-lg bg-gradient-to-r from-purple-400 via-fuchsia-500 to-pink-500">
+            <div class="bg-black/50 rounded-lg p-6 text-center">
+              <img src="https://i.postimg.cc/qgWr1T9D/core-Aayush.jpg" class="team-img" />
+              <h4 class="mt-4 font-semibold">Aayush Mishra</h4>
+              <p class="text-sm text-slate-400">Treasurer</p>
+            </div>
+          </div>
+
+          <!-- Team Member 6 -->
+          <div class="p-[2px] rounded-lg bg-gradient-to-r from-purple-400 via-fuchsia-500 to-pink-500">
+            <div class="bg-black/50 rounded-lg p-6 text-center">
+              <img src="https://i.postimg.cc/YvHHwx21/core-Iraa.jpg" class="team-img" />
+              <h4 class="mt-4 font-semibold">Iraa Jaykumar</h4>
+              <p class="text-sm text-slate-400">Tech Head</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-6 bg-black/60">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+        <p class="text-slate-300 mb-8">Want to collaborate, speak, or join Futurix? Get in touch with us.</p>
+        <a href="mailto:contact@futurix.org"
+          class="inline-block px-8 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-fuchsia-500 text-white font-semibold hover:scale-105 transition-transform">contact@futurix.org</a>
+        <div class="mt-10 flex justify-center gap-6 text-slate-400">
+          <a href="https://www.instagram.com/futurix.ctech"
+            class="hover:text-purple-400 transition-colors">Instagram</a>
+          <a href="https://www.linkedin.com/company/futurix-srmist"
+            class="hover:text-purple-400 transition-colors">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-6 text-center text-sm text-slate-500">
+    © <span id="year"></span> Futurix • All rights reserved.
+  </footer>
+
+  <!-- Your Custom JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+
+</html>
